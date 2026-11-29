@@ -9,6 +9,22 @@
       "tank": 16
     }
   },
+  "drain": {
+    "H0": {
+      "latestClear": 6,
+      "need": [
+        4,
+        6
+      ]
+    },
+    "J0": {
+      "latestClear": 8,
+      "need": [
+        1,
+        2
+      ]
+    }
+  },
   "guns": [
     {
       "id": "U",
