@@ -1,0 +1,15 @@
+{
+  "name": "snowmaker-handoff",
+  "version": "1.0.0",
+  "description": "本地造雪支路联调：合成泵阀料雪计水箱读数、组合喷雪规划与停机排空交接",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test",
+    "summary": "node input.mjs fixtures"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}

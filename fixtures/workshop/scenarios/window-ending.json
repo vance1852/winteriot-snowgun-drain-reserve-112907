@@ -1,0 +1,16 @@
+{
+  "id": "SC-3 冷窗收尾：双枪共用 H0，窗口紧张时先排空",
+  "now": 4,
+  "steps": [
+    { "type": "valve", "gun": "U", "at": 0, "state": "open" },
+    { "type": "pump-on", "trunk": "H", "at": 0, "gear": 4 },
+    { "type": "water", "trunk": "H", "gun": "U", "span": [0, 3], "value": 12 },
+    { "type": "pump-off", "trunk": "H", "at": 3 },
+    { "type": "snow", "gun": "U", "span": [0, 3], "value": 14 },
+    { "type": "drain-request", "low": "H0", "at": 3 },
+
+    { "type": "valve", "gun": "L", "at": 3, "state": "open" },
+    { "type": "pump-on", "trunk": "H", "at": 3, "gear": 4 },
+    { "type": "water", "trunk": "H", "gun": "L", "span": [3, 4], "value": 4 }
+  ]
+}

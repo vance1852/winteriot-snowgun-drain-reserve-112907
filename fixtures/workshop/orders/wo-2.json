@@ -1,0 +1,12 @@
+{
+  "id": "WO-2",
+  "windowId": "W2",
+  "horizon": 8,
+  "gears": { "H": 7, "J": 4 },
+  "segments": {
+    "U": 10,
+    "L": 8,
+    "I": 6
+  },
+  "blocked": []
+}

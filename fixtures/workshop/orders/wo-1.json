@@ -1,0 +1,10 @@
+{
+  "id": "WO-1",
+  "windowId": "W1",
+  "horizon": 9,
+  "segments": {
+    "U": 17,
+    "L": 22,
+    "I": 12
+  }
+}

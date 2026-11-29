@@ -1,0 +1,23 @@
+{
+  "id": "SC-1 正常交班：U 造在目标段并证实清空，I 有进水但料雪计偏低",
+  "now": 9,
+  "steps": [
+    { "type": "valve", "gun": "U", "at": 0, "state": "open" },
+    { "type": "pump-on", "trunk": "H", "at": 0, "gear": 4 },
+    { "type": "water", "trunk": "H", "gun": "U", "span": [0, 3], "value": 12 },
+    { "type": "pump-off", "trunk": "H", "at": 3 },
+    { "type": "drain-request", "low": "H0", "at": 3 },
+    { "type": "snow", "gun": "U", "span": [0, 3], "value": 18 },
+    { "type": "low-clear", "low": "H0", "at": 5 },
+    { "type": "tank", "trunk": "H", "at": 6, "level": 18 },
+
+    { "type": "valve", "gun": "I", "at": 0, "state": "open" },
+    { "type": "pump-on", "trunk": "J", "at": 0, "gear": 3 },
+    { "type": "water", "trunk": "J", "gun": "I", "span": [0, 4], "value": 12 },
+    { "type": "pump-off", "trunk": "J", "at": 4 },
+    { "type": "drain-request", "low": "J0", "at": 4 },
+    { "type": "snow", "gun": "I", "span": [0, 4], "value": 13 },
+    { "type": "low-clear", "low": "J0", "at": 6 },
+    { "type": "tank", "trunk": "J", "at": 6, "level": 4 }
+  ]
+}
